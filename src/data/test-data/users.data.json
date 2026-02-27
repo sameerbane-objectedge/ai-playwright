@@ -1,0 +1,38 @@
+{
+  "dev": {
+    "admin": {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    "user": {
+      "username": "user",
+      "password": "user123",
+      "role": "user"
+    }
+  },
+  "staging": {
+    "admin": {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    "user": {
+      "username": "user",
+      "password": "user123",
+      "role": "user"
+    }
+  },
+  "prod": {
+    "admin": {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    "user": {
+      "username": "user",
+      "password": "user123",
+      "role": "user"
+    }
+  }
+}

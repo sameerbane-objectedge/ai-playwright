@@ -1,0 +1,44 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "expectedResult": "success",
+    "description": "Valid admin login"
+  },
+  {
+    "username": "user",
+    "password": "user123",
+    "expectedResult": "success",
+    "description": "Valid standard user login"
+  },
+  {
+    "username": "",
+    "password": "password",
+    "expectedResult": "success",
+    "description": "Empty username — demo app accepts any input"
+  },
+  {
+    "username": "admin",
+    "password": "",
+    "expectedResult": "success",
+    "description": "Empty password — demo app accepts any input"
+  },
+  {
+    "username": "",
+    "password": "",
+    "expectedResult": "success",
+    "description": "Both fields empty — demo app accepts any input"
+  },
+  {
+    "username": "invaliduser",
+    "password": "wrongpassword",
+    "expectedResult": "success",
+    "description": "Invalid credentials — demo app accepts any input"
+  },
+  {
+    "username": "' OR 1=1 --",
+    "password": "' OR 1=1 --",
+    "expectedResult": "success",
+    "description": "SQL injection attempt — demo app accepts any input"
+  }
+]
